@@ -1,0 +1,15 @@
+name: TotalDays
+version: 1.0.0
+main: id.seiken.totaldays.TotalDays
+api-version: '1.21'
+depend: [PlaceholderAPI]
+author: Seiken
+description: PlaceholderAPI expansion untuk total hari di Overworld, Nether, dan End
+commands:
+  totaldays:
+    description: Kelola total hari world
+    usage: /totaldays reset <overworld|nether|end|all>
+permissions:
+  totaldays.reset:
+    description: Izin untuk mereset tick world
+    default: op
