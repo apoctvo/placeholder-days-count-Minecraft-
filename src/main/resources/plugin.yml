@@ -1,0 +1,7 @@
+name: TotalDays
+version: 1.0.0
+main: id.seiken.totaldays.TotalDays
+api-version: '1.21'
+depend: [PlaceholderAPI]
+author: Seiken
+description: PlaceholderAPI expansion untuk total hari di Overworld, Nether, dan End
